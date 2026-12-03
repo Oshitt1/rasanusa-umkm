@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="RasaNusa - Katalog produk UMKM makanan khas Sumatera Utara. Temukan cita rasa lokal pilihan.">
+  <title>RasaNusa — Cita Rasa Lokal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="curtain" id="curtain" aria-hidden="true"><span id="curtainText"></span></div>
+  <div class="announcement">Dukung produk lokal, rayakan cita rasa Nusantara <span>✦</span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="RasaNusa beranda">
+      <span class="brand-mark">R</span>
+      <span>rasa<span class="brand-light">nusa</span><small>LOCAL GOODNESS</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a class="nav-link active" href="#home">Beranda</a>
+      <a class="nav-link" href="#catalog">Katalog</a>
+      <a class="nav-link" href="#story">Tentang Kami</a>
+      <a class="nav-link" href="#contact">Kontak</a>
+    </nav>
+    <button class="cart-button" id="openCart" aria-label="Buka keranjang">
+      <span class="cart-icon">♧</span><span class="cart-label">Keranjang</span><b id="cartCount">0</b>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> PILIHAN UMKM SUMATERA UTARA</p>
+        <h1>Rasa lokal,<br><em>cerita istimewa.</em></h1>
+        <p class="hero-description">Temukan aneka makanan khas dan produk pilihan dari tangan kreatif pelaku UMKM lokal. Dibuat dengan sepenuh hati, untuk dinikmati bersama.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#catalog">Jelajahi Produk <span>↗</span></a>
+          <a class="text-link" href="#story">Kenali RasaNusa <span>→</span></a>
+        </div>
+        <div class="hero-note"><div class="avatar-stack"><i>✦</i><i>♡</i><i>✿</i></div><span>Bangga mendukung <strong>karya lokal</strong></span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div>
+        <div class="hero-sticker"><span>100%</span><small>RASA<br>LOKAL</small></div>
+        <div class="hero-caption"><span>01 / 04</span><span>THE TASTE OF NORTH SUMATRA</span></div>
+      </div>
+      <div class="hero-decor decor-one">✳</div><div class="hero-decor decor-two">✦</div>
+    </section>
+
+    <section class="trust-strip">
+      <div><strong>Produk pilihan</strong><span>Dikurasi untuk kualitas</span></div>
+      <div><strong>Dari usaha lokal</strong><span>Mendukung ekonomi daerah</span></div>
+      <div><strong>Pesan dengan mudah</strong><span>Langsung melalui WhatsApp</span></div>
+    </section>
+
+    <section class="catalog-section section-wrap" id="catalog">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow">TEMUKAN FAVORITMU</p><h2>Jelajahi <em>katalog.</em></h2></div>
+        <p class="section-intro">Dari camilan teman bersantai hingga buah tangan untuk orang tersayang.</p>
+      </div>
+
+      <div class="catalog-tools reveal">
+        <div class="category-list" id="categoryList">
+          <button class="category-chip selected" data-category="Semua">Semua produk</button>
+          <button class="category-chip" data-category="Kue & Roti">Kue & Roti</button>
+          <button class="category-chip" data-category="Camilan">Camilan</button>
+          <button class="category-chip" data-category="Sambal">Sambal</button>
+          <button class="category-chip" data-category="Oleh-oleh">Oleh-oleh</button>
+        </div>
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Cari produk..." aria-label="Cari produk"><kbd>⌘ K</kbd></label>
+      </div>
+
+      <div class="result-line"><span id="resultCount">Menampilkan 8 produk</span><span>URUTAN: <strong>PRODUK PILIHAN</strong></span></div>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty-state hidden" id="emptyState"><span>⌕</span><h3>Produk tidak ditemukan</h3><p>Coba kata kunci atau kategori lainnya.</p></div>
+    </section>
+
+    <section class="story-section" id="story">
+      <div class="story-image reveal">
+        <div class="story-photo"></div>
+        <div class="story-stamp">DIBUAT<br><strong>DENGAN HATI</strong><br>✳</div>
+      </div>
+      <div class="story-copy reveal">
+        <p class="eyebrow">CERITA DI BALIK RASA</p>
+        <h2>Lebih dari sekadar<br><em>sebuah rasa.</em></h2>
+        <p>RasaNusa hadir sebagai ruang untuk mengenal dan mendukung produk-produk UMKM makanan khas Sumatera Utara. Kami percaya, setiap produk lokal menyimpan cerita tentang tradisi, kreativitas, dan kerja keras.</p>
+        <p>Melalui katalog digital ini, kami ingin membuat produk lokal lebih mudah ditemukan dan semakin dekat dengan pelanggan.</p>
+        <a class="text-link" href="#contact">Kenali lebih dekat <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="values-section section-wrap">
+      <div class="section-heading centered reveal"><div><p class="eyebrow">KENAPA RASANUSA?</p><h2>Kecil usahanya, besar <em>ceritanya.</em></h2></div></div>
+      <div class="value-grid reveal">
+        <article><span class="value-icon">✳</span><h3>Rasa autentik</h3><p>Mengangkat kekayaan rasa dan inspirasi kuliner khas daerah.</p></article>
+        <article><span class="value-icon">♡</span><h3>Dukung lokal</h3><p>Memberi ruang lebih luas bagi produk dan pelaku UMKM.</p></article>
+        <article><span class="value-icon">✦</span><h3>Pilihan beragam</h3><p>Temukan aneka produk untuk dinikmati sendiri atau dibagikan.</p></article>
+      </div>
+    </section>
+
+    <section class="contact-banner reveal" id="contact">
+      <div><p class="eyebrow">ADA YANG INGIN DITANYAKAN?</p><h2>Mari ngobrol<br><em>tentang rasa.</em></h2><p>Hubungi kami untuk informasi produk, pemesanan, atau kerja sama.</p></div>
+      <a class="button button-light" id="contactWhatsApp" href="https://wa.me/6282178184483" target="_blank" rel="noopener">Hubungi via WhatsApp <span>↗</span></a>
+      <div class="banner-flower">✳</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">R</span><span>rasa<span class="brand-light">nusa</span><small>LOCAL GOODNESS</small></span></a>
+    <p>Merayakan cita rasa lokal, mendukung karya anak bangsa.</p>
+    <div class="footer-bottom"><span>© <span id="year"></span> RasaNusa. Website katalog UMKM by(osyn).</span><span>Dibuat dengan ♥ untuk produk lokal.</span></div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Keranjang belanja" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">PILIHANMU</p><h2>Keranjang</h2></div><button class="close-button" id="closeCart" aria-label="Tutup keranjang">×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-empty" id="cartEmpty"><span>♧</span><h3>Keranjang masih kosong</h3><p>Yuk, temukan produk favoritmu.</p></div>
+    <div class="cart-footer" id="cartFooter"><div class="subtotal"><span>Subtotal</span><strong id="cartSubtotal">Rp0</strong></div><button class="button button-dark checkout-button" id="checkoutButton">Pesan via WhatsApp <span>↗</span></button><small>Pesanan akan diteruskan ke WhatsApp untuk konfirmasi.</small></div>
+  </aside>
+
+  <dialog class="product-dialog" id="productDialog">
+    <button class="close-button dialog-close" id="closeDialog" aria-label="Tutup detail">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
